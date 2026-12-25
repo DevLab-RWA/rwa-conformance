@@ -1,0 +1,13 @@
+[profile.default]
+src = "../../onchain-id/contracts"
+out = "out"
+libs = []
+solc_version = "0.8.17"
+optimizer = false
+bytecode_hash = "none"
+cbor_metadata = false
+allow_paths = ["../.."]
+auto_detect_remappings = false
+remappings = [
+    "@openzeppelin/contracts/=../../openzeppelin-4.9.6/contracts/",
+]

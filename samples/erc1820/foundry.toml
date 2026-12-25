@@ -1,0 +1,14 @@
+[profile.default]
+src = "../../erc1820/contracts"
+out = "out"
+libs = []
+solc_version = "0.5.3"
+optimizer = true
+optimizer_runs = 200
+bytecode_hash = "none"
+cbor_metadata = false
+allow_paths = ["../.."]
+auto_detect_remappings = false
+remappings = [
+
+]
