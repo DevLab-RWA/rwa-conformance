@@ -23,5 +23,6 @@ No reliable report of a repayment was found.
 **Checklist.** C1 and C3: who holds each role, and is an unknown address among them. O9: somebody confirms each grant. C6 and
 C14: a bridge mints only against a real message.
 
-**rwa-watch.** Not visible in version 1.0.0. The roles are kept in a separate contract of the lending market, and a replay for
-acUSDC over the block of the grant reports nothing. Grants in the token itself are visible to `role-change`.
+**rwa-watch.** The grant is visible to `role-change` if the ACLManager is watched as a target with `type: contract`, possible since
+version 1.1.0. A replay over block 40687491 reports all five roles, six days before the attack. Watching only the token
+acUSDC is not enough: a replay for it over the same block reported nothing.
