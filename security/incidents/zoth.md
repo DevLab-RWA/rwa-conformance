@@ -20,5 +20,6 @@ a compensation programme.
 **Checklist.** C2: no single account can upgrade. C4 and O5: upgrades wait in a queue that somebody watches. O2: where the
 deployer's key lives.
 
-**rwa-watch.** Not visible in version 1.0.0: it watches tokens, and this vault is not one. The same change to a token is
-visible to `upgrade`.
+**rwa-watch.** The change is visible to `upgrade` if the vault is watched as a target with `type: contract`, possible since version
+1.1.0. A replay over block 22094140 reports the new code. The withdrawal came thirty-six seconds later, so a report alone
+would hardly have stopped it.
